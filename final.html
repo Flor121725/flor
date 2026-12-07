@@ -5,6 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pagina final</title>
+    <!--link: Conecta el archivo HTML con otro archivo, en este caso, el CSS.
+    rel="stylesheet": Indica que el archivo relacionado es una hoja de estilos.
+    href: Indica la ubicación del archivo CSS.
+    ./index.css: Es la ruta del archivo CSS que se quiere conectar con el HTML.-->
     <link rel="stylesheet" href="./index.css">
 </head>
 
@@ -13,103 +17,119 @@
     <!--nav:se usa para crear el menu de navegacion de la pagina-->
     <header>
         <nav>
-    <a href="index.html">
-        <h2>Fashion Week</h2>
-    </a>
-    </nav>
+            <a href="index.html">
+                <h2>Fashion Week</h2>
+            </a>
+        </nav>
     </header>
     <!--main: se usa para organizar el contenido principal de la pagina-->
     <main>
-    <section class="container">
-        <form action="">
-            <div class="container-form">
-                <p>¿cual es tu puntuacion al outfit de la coleccion de Invierno?</p>
-                <label for="gustos1">★☆☆☆☆1</label>
-                <input type="radio" name="gustos" id="gustos1" value="1">
-                <label for="gustos2">★★☆☆☆2</label>
-                <input type="radio" name="gustos" id="gustos2" value="2">
-                <label for="gustos3">★★★☆☆3</label>
-                <input type="radio" name="gustos" id="gustos3" value="3">
-                <label for="gustos4">★★★★☆4</label>
-                <input type="radio" name="gustos" id="gustos4" value="4">
-                <label for="gustos5">★★★★★5</label>
-                <input type="radio" name="gustos" id="gustos5" value="5">
-            </div>
-            <button><a href="https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/sergio-hudson">coleccion de
-                    invierno</a></button>
-            <div class="comentario">
-                <label for="textarea">Danos tu opinión</label>
-                <textarea class="textarea" name="textarea" id="textarea" cols="30" rows="10"></textarea>
-            </div>
-            <div class="container-form">
-                <p>¿cual es tu puntuacion al outfit de la coleccion de Otoño?</p>
-                <label for="gustos1">★☆☆☆☆1</label>
-                <input type="radio" name="gustos" id="gustos1" value="1">
-                <label for="gustos2">★★☆☆☆2</label>
-                <input type="radio" name="gustos" id="gustos2" value="2">
-                <label for="gustos3">★★★☆☆3</label>
-                <input type="radio" name="gustos" id="gustos3" value="3">
-                <label for="gustos4">★★★★☆4</label>
-                <input type="radio" name="gustos" id="gustos4" value="4">
-                <label for="gustos5">★★★★★5</label>
-                <input type="radio" name="gustos" id="gustos5" value="5">
-            </div>
-            <button><a href="https://www.cos.com/en-us/runway/autumn-winter-2025">coleccion de otoño</a></button>
-            <div class="comentario">
-                <label for="textarea">Danos tu opinión</label>
-                <textarea class="textarea" name="textarea" id="textarea" cols="30" rows="10"></textarea>
-            </div>
-            <div class="container-form">
-                <p>¿cual es tu puntuacion al outfit de la coleccion de Resort?</p>
-                <label for="gustos1">★☆☆☆☆1</label>
-                <input type="radio" name="gustos" id="gustos1" value="1">
-                <label for="gustos2">★★☆☆☆2</label>
-                <input type="radio" name="gustos" id="gustos2" value="2">
-                <label for="gustos3">★★★☆☆3</label>
-                <input type="radio" name="gustos" id="gustos3" value="3">
-                <label for="gustos4">★★★★☆4</label>
-                <input type="radio" name="gustos" id="gustos4" value="4">
-                <label for="gustos5">★★★★★5</label>
-                <input type="radio" name="gustos" id="gustos5" value="5">
-            </div>
-            <button><a
-                    href="https://wwd.com/fashion-news/shows-reviews/gallery/sergio-hudson-resort-2026-collection-photos-1237925993/">coleccion
-                    de resort</a></button>
-            <div class="comentario">
-                <label for="textarea">Danos tu opinión</label>
-                <textarea class="textarea" name="textarea" id="textarea" cols="30" rows="10"></textarea>
-            </div>
-            <div class="container-form">
-                <p>¿cual es tu puntuacion al outfit de la coleccion de Primavera?</p>
-                <label for="gustos1">★☆☆☆☆1</label>
-                <input type="radio" name="gustos" id="gustos1" value="1">
-                <label for="gustos2">★★☆☆☆2</label>
-                <input type="radio" name="gustos" id="gustos2" value="2">
-                <label for="gustos3">★★★☆☆3</label>
-                <input type="radio" name="gustos" id="gustos3" value="3">
-                <label for="gustos4">★★★★☆4</label>
-                <input type="radio" name="gustos" id="gustos4" value="4">
-                <label for="gustos5">★★★★★5</label>
-                <input type="radio" name="gustos" id="gustos5" value="5">
-            </div>
-            <button><a
-                    href="https://wwd.com/fashion-news/shows-reviews/gallery/sergio-hudson-spring-2026-ready-to-wear-photos-1238148138/">coleccion
-                    de primavera</a></button>
-            <div class="comentario">
-                <label for="textarea">Danos tu opinión</label>
-                <textarea class="textarea" name="textarea" id="textarea" cols="30" rows="10"></textarea>
-                <button class="enviar">enviar</button>
-            </div>
-        </form>
-    </section>
+        <section class="container">
+            <!--form: Es una etiqueta que permite crear un formulario para que el usuario pueda ingresar, seleccionar y enviar información.-->
+            <form action="">
+                <!--div: Es una etiqueta que sirve para agrupar y organizar elementos HTML dentro de un contenedor, para poder modificarlos y darles estilos con CSS.-->
+                <div class="container-form">
+                    <!--p: Es una etiqueta que se utiliza para escribir párrafos o textos dentro de una página HTML.-->
+                    <p>¿cual es tu puntuacion al outfit de la coleccion de Invierno?</p>
+                    <!--label: Es una etiqueta que identifica o describe un campo del formulario.-->
+                    <!--for: Permite que al hacer clic en el texto del label, se active o seleccione el campo al que está conectado.-->
+                    <label for="gustos1">★☆☆☆☆1</label>
+                    <!--input: Permite ingresar o seleccionar información.-->
+                    <!--id: Identifica un elemento de manera individual-->
+                    <!--name: Identifica los datos de un campo y agrupa los botones de tipo radio.-->
+                    <!--value: Indica el valor que se envía cuando se selecciona una opción.-->
+                    <!--type: Indica qué tipo de campo se va a crear. En este caso, radio crea un botón circular para seleccionar una opción.-->
+                    <input type="radio" name="gustos" id="gustos1" value="1">
+                    <label for="gustos2">★★☆☆☆2</label>
+                    <input type="radio" name="gustos" id="gustos2" value="2">
+                    <label for="gustos3">★★★☆☆3</label>
+                    <input type="radio" name="gustos" id="gustos3" value="3">
+                    <label for="gustos4">★★★★☆4</label>
+                    <input type="radio" name="gustos" id="gustos4" value="4">
+                    <label for="gustos5">★★★★★5</label>
+                    <input type="radio" name="gustos" id="gustos5" value="5">
+                </div>
+                <!--button: Es una etiqueta que crea un botón que permite al usuario realizar una acción al hacer clic.-->
+                <!--a: Es una etiqueta que permite crear enlaces para llevar al usuario a otra página o sitio web.-->
+                <!--href: Es un atributo que indica la dirección de la página web a la que lleva un enlace.-->
+                <button><a href="https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/sergio-hudson">coleccion de
+                        invierno</a></button>
+                <div class="comentario">
+                    <label for="textarea">Danos tu opinión</label>
+                    <!--textarea: Crea un espacio para escribir comentarios o textos largos.-->
+                    <textarea class="textarea" name="textarea" id="textarea" cols="30" rows="10"></textarea>
+                </div>
+                <!--class: Es un atributo que permite identificar y agrupar elementos HTML para poder aplicarles estilos mediante CSS.-->
+                <div class="container-form">
+                    <p>¿cual es tu puntuacion al outfit de la coleccion de Otoño?</p>
+                    <label for="gustos1">★☆☆☆☆1</label>
+                    <input type="radio" name="gustos" id="gustos1" value="1">
+                    <label for="gustos2">★★☆☆☆2</label>
+                    <input type="radio" name="gustos" id="gustos2" value="2">
+                    <label for="gustos3">★★★☆☆3</label>
+                    <input type="radio" name="gustos" id="gustos3" value="3">
+                    <label for="gustos4">★★★★☆4</label>
+                    <input type="radio" name="gustos" id="gustos4" value="4">
+                    <label for="gustos5">★★★★★5</label>
+                    <input type="radio" name="gustos" id="gustos5" value="5">
+                </div>
+                <button><a href="https://www.cos.com/en-us/runway/autumn-winter-2025">coleccion de otoño</a></button>
+                <div class="comentario">
+                    <label for="textarea">Danos tu opinión</label>
+                    <textarea class="textarea" name="textarea" id="textarea" cols="30" rows="10"></textarea>
+                </div>
+                <div class="container-form">
+                    <p>¿cual es tu puntuacion al outfit de la coleccion de Resort?</p>
+                    <label for="gustos1">★☆☆☆☆1</label>
+                    <input type="radio" name="gustos" id="gustos1" value="1">
+                    <label for="gustos2">★★☆☆☆2</label>
+                    <input type="radio" name="gustos" id="gustos2" value="2">
+                    <label for="gustos3">★★★☆☆3</label>
+                    <input type="radio" name="gustos" id="gustos3" value="3">
+                    <label for="gustos4">★★★★☆4</label>
+                    <input type="radio" name="gustos" id="gustos4" value="4">
+                    <label for="gustos5">★★★★★5</label>
+                    <input type="radio" name="gustos" id="gustos5" value="5">
+                </div>
+                <button><a
+                        href="https://wwd.com/fashion-news/shows-reviews/gallery/sergio-hudson-resort-2026-collection-photos-1237925993/">coleccion
+                        de resort</a></button>
+                <div class="comentario">
+                    <label for="textarea">Danos tu opinión</label>
+                    <textarea class="textarea" name="textarea" id="textarea" cols="30" rows="10"></textarea>
+                </div>
+                <div class="container-form">
+                    <p>¿cual es tu puntuacion al outfit de la coleccion de Primavera?</p>
+                    <label for="gustos1">★☆☆☆☆1</label>
+                    <input type="radio" name="gustos" id="gustos1" value="1">
+                    <label for="gustos2">★★☆☆☆2</label>
+                    <input type="radio" name="gustos" id="gustos2" value="2">
+                    <label for="gustos3">★★★☆☆3</label>
+                    <input type="radio" name="gustos" id="gustos3" value="3">
+                    <label for="gustos4">★★★★☆4</label>
+                    <input type="radio" name="gustos" id="gustos4" value="4">
+                    <label for="gustos5">★★★★★5</label>
+                    <input type="radio" name="gustos" id="gustos5" value="5">
+                </div>
+                <button><a
+                        href="https://wwd.com/fashion-news/shows-reviews/gallery/sergio-hudson-spring-2026-ready-to-wear-photos-1238148138/">coleccion
+                        de primavera</a></button>
+                <div class="comentario">
+                    <label for="textarea">Danos tu opinión</label>
+                    <textarea class="textarea" name="textarea" id="textarea" cols="30" rows="10"></textarea>
+                    <button class="enviar">enviar</button>
+                </div>
+            </form>
+        </section>
     </main>
+    <!--footer: Es una etiqueta que crea el pie de página de un sitio web. Generalmente contiene información de contacto, redes sociales o derechos de autor.-->
     <footer>
-    <h4>Más sobre nosotros en:</h4>
-    <ul>
-        <li><a href="https://www.youtube.com/@FashionFeed" target="_blank">🎥YouTube </a></li>
-        <li><a href="https://www.instagram.com/fashionweek/" target="_blank">📷instragram</a></li>
-    </ul>
-</footer>
+        <h4>Más sobre nosotros en:</h4>
+        <ul>
+            <li><a href="https://www.youtube.com/@FashionFeed" target="_blank">🎥YouTube </a></li>
+            <li><a href="https://www.instagram.com/fashionweek/" target="_blank">📷instragram</a></li>
+        </ul>
+    </footer>
 </body>
 
 </html>
